@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  min-height: 100vh;
+}
+
+@layer components {
+  .prose-hcai h2 {
+    @apply text-xl font-semibold text-ink mt-8 mb-3;
+  }
+  .prose-hcai h3 {
+    @apply text-lg font-medium text-ink mt-6 mb-2;
+  }
+  .prose-hcai p {
+    @apply text-ink-muted leading-relaxed mb-3;
+  }
+  .prose-hcai ul {
+    @apply list-disc pl-5 space-y-1 text-ink-muted mb-4;
+  }
+  .prose-hcai li {
+    @apply leading-relaxed;
+  }
+  .card {
+    @apply rounded-2xl border border-slate-200/80 bg-white shadow-card;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-brand px-4 py-2 text-sm font-medium text-white transition hover:bg-brand-dark;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-ink transition hover:bg-surface-muted;
+  }
+}
