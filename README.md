@@ -2,6 +2,8 @@
 
 Interactive study platform for **Human-Centred Artificial Intelligence** (OVGU, SoSe 26).
 
+**Live site:** [https://hcai-study-hub.vercel.app/](https://hcai-study-hub.vercel.app/)
+
 ## Features
 
 - Full syllabus schedule, grading, and literature
